@@ -2,7 +2,7 @@ Craft Everything
 
 Ever wanted an item in Terraria but hated grinding for hours to get it from a random enemy? Craft Everything aims to change that!
 
-
+**For players:** This is the source-code repository. For the full mod description, screenshots, release information, and player-facing instructions, visit the [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3817567237).
 
 Almost every item you can think of now has a crafting recipe! From rare weapons and powerful accessories to NPC-exclusive items, vanity sets, pets, tools, furniture, and more.
 
