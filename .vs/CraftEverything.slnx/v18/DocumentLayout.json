@@ -1,0 +1,322 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\build.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:build.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\description_workshop.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:description_workshop.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\description.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:description.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\content\\recipes\\weapons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:content\\recipes\\weapons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\content\\luminitetransmutaion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:content\\luminitetransmutaion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\content\\recipes\\keys, pets, \u0026 consumables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:content\\recipes\\keys, pets, \u0026 consumables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\common\\globalnpcs\\craftingcrystalglobalnpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:common\\globalnpcs\\craftingcrystalglobalnpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\content\\items\\craftingcrystal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:content\\items\\craftingcrystal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\content\\recipes\\recipehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:content\\recipes\\recipehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\content\\items\\altaricon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:content\\items\\altaricon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\localization\\en-us.hjson||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:localization\\en-us.hjson||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\common\\players\\altariconplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:common\\players\\altariconplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\common\\systems\\altariconsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:common\\systems\\altariconsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\content\\recipes\\materials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:content\\recipes\\materials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\content\\recipes\\accessories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:content\\recipes\\accessories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\content\\recipes\\placeabletiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:content\\recipes\\placeabletiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|c:\\users\\ou812\\documents\\my games\\terraria\\tmodloader\\modsources\\crafteverything\\content\\recipes\\tavernkeep items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F02CE2BB-2202-C39F-0867-1AA3A7E51665}|CraftEverything.csproj|solutionrelative:content\\recipes\\tavernkeep items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "description_workshop.txt",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\description_workshop.txt",
+              "RelativeDocumentMoniker": "description_workshop.txt",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\description_workshop.txt",
+              "RelativeToolTip": "description_workshop.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwCAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-10-12T02:45:40.742Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "description.txt",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\description.txt",
+              "RelativeDocumentMoniker": "description.txt",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\description.txt",
+              "RelativeToolTip": "description.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-10-12T02:45:37.469Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "build.txt",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\build.txt",
+              "RelativeDocumentMoniker": "build.txt",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\build.txt",
+              "RelativeToolTip": "build.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-10-12T02:45:26.923Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LuminiteTransmutaion.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\LuminiteTransmutaion.cs",
+              "RelativeDocumentMoniker": "Content\\LuminiteTransmutaion.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\LuminiteTransmutaion.cs",
+              "RelativeToolTip": "Content\\LuminiteTransmutaion.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA/wCQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T09:44:46.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Tavernkeep Items.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\Tavernkeep Items.cs",
+              "RelativeDocumentMoniker": "Content\\Recipes\\Tavernkeep Items.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\Tavernkeep Items.cs",
+              "RelativeToolTip": "Content\\Recipes\\Tavernkeep Items.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T08:15:35.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PlaceableTiles.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\PlaceableTiles.cs",
+              "RelativeDocumentMoniker": "Content\\Recipes\\PlaceableTiles.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\PlaceableTiles.cs",
+              "RelativeToolTip": "Content\\Recipes\\PlaceableTiles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T08:15:35.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Keys, Pets, \u0026 Consumables.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\Keys, Pets, \u0026 Consumables.cs",
+              "RelativeDocumentMoniker": "Content\\Recipes\\Keys, Pets, \u0026 Consumables.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\Keys, Pets, \u0026 Consumables.cs",
+              "RelativeToolTip": "Content\\Recipes\\Keys, Pets, \u0026 Consumables.cs",
+              "ViewState": "AgIAACwCAAAAAAAAAAAswFkCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T08:15:35.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Weapons.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\Weapons.cs",
+              "RelativeDocumentMoniker": "Content\\Recipes\\Weapons.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\Weapons.cs",
+              "RelativeToolTip": "Content\\Recipes\\Weapons.cs",
+              "ViewState": "AgIAAPgCAAAAAAAAAAAswCUDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T08:15:35.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Accessories.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\Accessories.cs",
+              "RelativeDocumentMoniker": "Content\\Recipes\\Accessories.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\Accessories.cs",
+              "RelativeToolTip": "Content\\Recipes\\Accessories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T08:15:35.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Materials.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\Materials.cs",
+              "RelativeDocumentMoniker": "Content\\Recipes\\Materials.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\Materials.cs",
+              "RelativeToolTip": "Content\\Recipes\\Materials.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T08:15:35.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AltarIconSystem.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Common\\Systems\\AltarIconSystem.cs",
+              "RelativeDocumentMoniker": "Common\\Systems\\AltarIconSystem.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Common\\Systems\\AltarIconSystem.cs",
+              "RelativeToolTip": "Common\\Systems\\AltarIconSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T08:15:35.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AltarIconPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Common\\Players\\AltarIconPlayer.cs",
+              "RelativeDocumentMoniker": "Common\\Players\\AltarIconPlayer.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Common\\Players\\AltarIconPlayer.cs",
+              "RelativeToolTip": "Common\\Players\\AltarIconPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T08:15:35.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "en-US.hjson",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Localization\\en-US.hjson",
+              "RelativeDocumentMoniker": "Localization\\en-US.hjson",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Localization\\en-US.hjson",
+              "RelativeToolTip": "Localization\\en-US.hjson",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-16T08:15:35.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AltarIcon.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Items\\AltarIcon.cs",
+              "RelativeDocumentMoniker": "Content\\Items\\AltarIcon.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Items\\AltarIcon.cs",
+              "RelativeToolTip": "Content\\Items\\AltarIcon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T08:15:35.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RecipeHelper.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\RecipeHelper.cs",
+              "RelativeDocumentMoniker": "Content\\Recipes\\RecipeHelper.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Recipes\\RecipeHelper.cs",
+              "RelativeToolTip": "Content\\Recipes\\RecipeHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T08:15:35.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CraftingCrystalGlobalNPC.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Common\\GlobalNPCs\\CraftingCrystalGlobalNPC.cs",
+              "RelativeDocumentMoniker": "Common\\GlobalNPCs\\CraftingCrystalGlobalNPC.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Common\\GlobalNPCs\\CraftingCrystalGlobalNPC.cs",
+              "RelativeToolTip": "Common\\GlobalNPCs\\CraftingCrystalGlobalNPC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T08:07:23.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CraftingCrystal.cs",
+              "DocumentMoniker": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Items\\CraftingCrystal.cs",
+              "RelativeDocumentMoniker": "Content\\Items\\CraftingCrystal.cs",
+              "ToolTip": "C:\\Users\\ou812\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\CraftEverything\\Content\\Items\\CraftingCrystal.cs",
+              "RelativeToolTip": "Content\\Items\\CraftingCrystal.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T07:59:24.747Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

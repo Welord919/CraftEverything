@@ -1,0 +1,33 @@
+﻿Ever wanted an item in Terraria but hated grinding for hours to get it from a random enemy? [B]Craft Everything[/B] aims to change that!
+
+Almost every item you can think of now has a crafting recipe! From rare weapons and powerful accessories to NPC-exclusive items, vanity sets, pets, tools, furniture, and more.
+
+This is like the extra recipe mods you know and love, but with the number of items given recipes blown out of the water!
+
+Features
+- [B]Weapons:[/B] Craft many boss, Moon Lord, dungeon, event, and enemy weapons with progression-appropriate materials.
+- [B]Accessories:[/B] Craft basically every accessory without needing to find a certain enemy.
+- [B]Tools & Equipment:[/B] Craft exploration tools, hooks, special buckets, and other useful equipment.
+- [B]NPC Items:[/B] Get access to NPC shop items, exclusive drops, and clothing sets through crafting.
+- [B]Consumables:[/B] Craft bombs, dynamite, ammunition, event items, and many others!
+- [B]Tiles:[/B] Craft different crafting stations and furniture.
+- [B]Portable Stations:[/B] Use the Altar Icon for Demon/Crimson Altar recipes or the Crafting Crystal for all tile-based crafting stations while the item is carried or equipped.
+- [B]Custom Items:[/B] Includes the Altar Icon, Crafting Crystal, and ore-reclamation items.
+- [B]Luminite Transmutation:[/B] Transform supported ores and bars into Luminite.
+
+Recipes use vanilla Terraria items, with ingredient costs designed to keep rarer and more powerful items appropriately challenging to craft. Stations and materials are assigned manually by progression tier rather than automatically by item rarity. This is not the final release version, so balancing may continue to change.
+
+(Recipe Browser recommended...)
+
+[h2]0.3.3 Updates[/h2]
+- Removed the automatic rarity-based progression system and manually audited recipe stations and materials.
+- Corrected Magic Dagger to require hardmode materials at a Mythril/Orichalcum Anvil.
+- Preserved the existing Magic Quiver recipe using Souls of Light at a Mythril/Orichalcum Anvil.
+- Added recipes for Nanites, Step Stool, Celebration Mk2, Portal Gun, Breaker Blade, Laser Rifle, Clockwork Assault Rifle, and Pwnhammer.
+- Added portable Demon/Crimson Altar access through the Altar Icon.
+- Added the Crafting Crystal, which provides access to all tile-based crafting stations while carried or equipped.
+- Added descriptions and modern localization for the new portable crafting accessories.
+- Removed a duplicate Bone Glove recipe and corrected several hardmode and post-Plantera crafting stations.
+
+[B]Less grinding. More crafting.[/B][quote=tModLoader CraftEverything]
+Developed By Welord[/quote]

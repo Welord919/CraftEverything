@@ -1,0 +1,3 @@
+displayName = Craft Everything
+author = Welord
+version = 0.3.4

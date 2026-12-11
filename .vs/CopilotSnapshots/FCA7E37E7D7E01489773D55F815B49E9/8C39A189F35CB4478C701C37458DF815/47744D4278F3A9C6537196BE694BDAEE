@@ -1,0 +1,32 @@
+﻿using Terraria;
+using Terraria.ModLoader;
+using Terraria.UI;
+using CraftEverything.Common.Players;
+
+namespace CraftEverything.Common.Systems
+{
+    /// <summary>
+    /// Applies portable Demon/Crimson Altar access after vanilla player
+    /// tile adjacency has been rebuilt for the current tick.
+    /// </summary>
+    public class AltarIconSystem : ModSystem
+    {
+        public override void PostUpdatePlayers()
+        {
+            for (int i = 0; i < Main.maxPlayers; i++)
+            {
+                Player player = Main.player[i];
+                if (player.active)
+                    player.GetModPlayer<AltarIconPlayer>().ApplyAltarCraftingAccess();
+            }
+
+        public override void ModifyInterfaceLayers(System.Collections.Generic.List<GameInterfaceLayer> layers)
+        {
+            // Recipe availability can be refreshed while the inventory UI is
+            // drawing, so refresh the local player's station flags here too.
+            if (Main.LocalPlayer != null && Main.LocalPlayer.active)
+                Main.LocalPlayer.GetModPlayer<AltarIconPlayer>().ApplyAltarCraftingAccess();
+        }
+        }
+    }
+}

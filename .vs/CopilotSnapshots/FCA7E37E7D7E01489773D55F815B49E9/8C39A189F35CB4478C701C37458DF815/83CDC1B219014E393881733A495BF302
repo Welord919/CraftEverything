@@ -1,0 +1,23 @@
+﻿using Terraria;
+using Terraria.ModLoader;
+using CraftEverything.Common.Players;
+
+namespace CraftEverything.Common.Systems
+{
+    /// <summary>
+    /// Applies portable Demon/Crimson Altar access after vanilla player
+    /// tile adjacency has been rebuilt for the current tick.
+    /// </summary>
+    public class AltarIconSystem : ModSystem
+    {
+        public override void PostUpdatePlayers()
+        {
+            for (int i = 0; i < Main.maxPlayers; i++)
+            {
+                Player player = Main.player[i];
+                if (player.active)
+                    player.GetModPlayer<AltarIconPlayer>().ApplyAltarCraftingAccess();
+            }
+        }
+    }
+}

@@ -1,0 +1,69 @@
+﻿using Terraria;
+using Terraria.ID;
+using Terraria.ModLoader;
+using CraftEverything.Content.Items;
+
+namespace CraftEverything.Common.Players
+{
+    /// <summary>
+    /// Makes the Demon/Crimson Altar station available while an Altar Icon
+    /// is carried in the main inventory or equipped as an accessory.
+    /// </summary>
+    public class AltarIconPlayer : ModPlayer
+    {
+        private bool altarCraftingEnabled;
+
+        public void EnableAltarCrafting()
+        {
+            altarCraftingEnabled = true;
+        }
+
+        public override void ResetEffects()
+        {
+            altarCraftingEnabled = false;
+        }
+
+        public override void PostUpdateMiscEffects()
+        {
+            ApplyAltarCraftingAccess();
+        }
+
+        public override void PostUpdate()
+        {
+            ApplyAltarCraftingAccess();
+        }
+
+        public void ApplyAltarCraftingAccess()
+        {
+            if (altarCraftingEnabled || HasAltarIcon())
+            {
+                Player.adjTile[TileID.DemonAltar] = true;
+
+                // Crimson Altars use a separate tile ID in some tModLoader
+                // versions, while recipes commonly use DemonAltar as the
+                // shared altar station.
+                if (TileID.CrimsonAltar < Player.adjTile.Length)
+                    Player.adjTile[TileID.CrimsonAltar] = true;
+            }
+        }
+
+        private bool HasAltarIcon()
+        {
+            int altarIconType = ModContent.ItemType<AltarIcon>();
+
+            for (int i = 0; i < Player.inventory.Length; i++)
+            {
+                if (Player.inventory[i].type == altarIconType)
+                    return true;
+            }
+
+            for (int i = 0; i < Player.armor.Length; i++)
+            {
+                if (Player.armor[i].type == altarIconType)
+                    return true;
+            }
+
+            return false;
+        }
+    }
+}

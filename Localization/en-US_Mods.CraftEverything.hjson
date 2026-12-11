@@ -1,0 +1,62 @@
+Items: {
+	CelestialOreReclamationCharm: {
+		DisplayName: Celestial Ore Reclamation Charm
+		Tooltip: ""
+	}
+
+	HardmodeOreReclamationCharm: {
+		DisplayName: Hardmode Ore Reclamation Charm
+		Tooltip: ""
+	}
+
+	OreReclamationCharm: {
+		DisplayName: Ore Reclamation Charm
+		Tooltip: ""
+	}
+
+	AltarIcon: {
+	}
+
+	CraftingCrystal: {
+	}
+}
+
+Conditions: {
+	AfterEyeOfCthulhu: After defeating the Eye of Cthulhu
+	AfterEvilBoss: After defeating the Eater of Worlds or Brain of Cthulhu
+	AfterSkeletron: After defeating Skeletron
+	AfterWallOfFlesh: After defeating the Wall of Flesh
+	AfterFirstMechanicalBoss: After defeating a Mechanical Boss
+	AfterSecondMechanicalBoss: After defeating two Mechanical Bosses
+	AfterAllMechanicalBosses: After defeating all three Mechanical Bosses
+	AfterPlantera: After defeating Plantera
+	AfterGolem: After defeating Golem
+	AfterDukeFishron: After defeating Duke Fishron
+	AfterEmpressOfLight: After defeating the Empress of Light
+	AfterMoonLord: After defeating Moon Lord
+	AfterEverscream: After defeating Everscream
+	AfterLunaticCultist: After defeating the Lunatic Cultist
+	AfterSkeletronPrime: After defeating Skeletron Prime
+	AfterTwins: After defeating the Twins
+	AfterDestroyer: After defeating the Destroyer
+	AfterPumpking: After defeating Pumpking
+	AfterIceQueen: After defeating the Ice Queen
+	AfterMartianMadness: After clearing the Martian Madness event
+	AfterSantaNK1: After defeating Santa-NK1
+	AfterMourningWood: After defeating Mourning Wood
+	AfterQueenSlime: After defeating Queen Slime
+	AfterMechanicalBoss: After defeating a Mechanical Boss
+	AfterQueenBee: After defeating Queen Bee
+	AfterKingSlime: After defeating King Slime
+}
+
+Configs: {
+	Config: {
+		DisplayName: Config
+
+		RespectOreProgression: {
+			Label: Respect Ore Progression
+			Tooltip: If disabled, the Ore Reclamation system will ignore the conditions for how many Alters have been broken for Cobalt, Mythril, and Adamantite or if Plantera has been defeated for Chlorophyte. This will break progression.
+		}
+	}
+}

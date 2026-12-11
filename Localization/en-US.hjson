@@ -1,0 +1,15 @@
+Mods: {
+	CraftEverything: {
+		Items: {
+			AltarIcon: {
+				DisplayName: Altar Icon
+				Tooltip: Counts as being near a Demon or Crimson Altar while carried or equipped
+			}
+
+			CraftingCrystal: {
+				DisplayName: Crafting Crystal
+				Tooltip: Counts as being near every crafting station while carried or equipped
+			}
+		}
+	}
+}

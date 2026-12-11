@@ -1,0 +1,13 @@
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\obj\Debug\net8.0\CraftEverything.csproj.AssemblyReference.cache
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\obj\Debug\net8.0\CraftEverything.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\obj\Debug\net8.0\CraftEverything.AssemblyInfoInputs.cache
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\obj\Debug\net8.0\CraftEverything.AssemblyInfo.cs
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\obj\Debug\net8.0\CraftEverything.csproj.CoreCompileInputs.cache
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\bin\Debug\net8.0\CraftEverything.deps.json
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\bin\Debug\net8.0\CraftEverything.dll
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\bin\Debug\net8.0\CraftEverything.pdb
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\obj\Debug\net8.0\CraftEverything.dll
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\obj\Debug\net8.0\refint\CraftEverything.dll
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\obj\Debug\net8.0\CraftEverything.pdb
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\obj\Debug\net8.0\ref\CraftEverything.dll
+C:\Users\ou812\Documents\My Games\Terraria\tModLoader\ModSources\CraftEverything\obj\Debug\net8.0\CraftEve.EB7B9156.Up2Date
